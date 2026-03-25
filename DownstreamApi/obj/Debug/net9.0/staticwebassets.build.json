@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "rJGeVsjwAc5GOVSk+JdgJMwsLquo+VXqNyFUUSMrlbc=",
+  "Source": "DownstreamApi",
+  "BasePath": "_content/DownstreamApi",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
